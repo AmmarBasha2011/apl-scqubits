@@ -1,0 +1,20 @@
+{
+  "name": "scqubits",
+  "package": "scqubits",
+  "version": "1.0.0",
+  "title": "مكتبة scqubits للغة APL",
+  "description": "مكتبة scqubits للغة APL. كلمات عربية للغة APL تلف حزمة scqubits.",
+  "entry": "scqubits_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "scqubits"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "scqubits"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-scqubits"
+}
